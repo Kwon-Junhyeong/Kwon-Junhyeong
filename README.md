@@ -20,7 +20,7 @@ Robotics Software Engineer | robot audition and deep-learning perception, SLAM a
 | Project | What it does | Links |
 |---|---|---|
 | Geometry-initialized self-calibration of microphone arrays on rigid bodies | Transfer functions computed from the body's geometry and channel responses learned from its own unlabeled recordings, with no trained model. Code for the paper submitted to IEEE Signal Processing Letters. | [geometry-initialized-self-calibration](https://github.com/Kwon-Junhyeong/geometry-initialized-self-calibration) |
-| Sound source localization on a robot body | Speaker direction and speech separation with 4 microphones on a robot body (KIST AI and Robotics Institute) | [robot-body-sound-localization](https://github.com/Kwon-Junhyeong/robot-body-sound-localization) |
+| Sound source localization on a robot body | Speaker direction and speech separation with 4 microphones on a robot body (KIST AI and Robotics Institute) | [robot-body-sound-localization](https://github.com/Kwon-Junhyeong/robot-body-sound-localization), [Case study](https://kwon-junhyeong.github.io/robot-body-sound-localization/) |
 | Localization without measured or labeled acoustic data | Body response computed from CAD and channel delays estimated from unlabeled audio, with no trained model | [calibration-free-sound-localization](https://github.com/Kwon-Junhyeong/calibration-free-sound-localization) |
 | Conformal prediction for sound source localization | A region that contains the true direction with a chosen probability | [conformal-sound-localization](https://github.com/Kwon-Junhyeong/conformal-sound-localization) |
 | Audiovisual sound event localization | DCASE 2026 Task 3 audiovisual track: low-threshold detection, a learned reranker, and dense mask output. 3rd place in the ranking, highest AP75 of 15 systems. | [audiovisual-sound-event-localization](https://github.com/Kwon-Junhyeong/audiovisual-sound-event-localization) |
@@ -29,8 +29,8 @@ Robotics Software Engineer | robot audition and deep-learning perception, SLAM a
 
 | Project | What it does | Links |
 |---|---|---|
-| Generative survivor search | Disaster-site search robot without a prior map: generated maps of the unseen space, weighted by what it hears (ROS 2, Jetson Orin Nano). Dean's Award, 2026 CAU Engineering Fair. | [generative-survivor-search](https://github.com/Kwon-Junhyeong/generative-survivor-search) |
-| Smart indoor walker | Maps a room with LiDAR, drives to a clicked goal, and lifts its seat (ROS 2, Nav2). Top Excellence Award, 2025 SDGs Social Problem-Solving Competition. | [smart-indoor-walker](https://github.com/Kwon-Junhyeong/smart-indoor-walker) |
+| Generative survivor search | Disaster-site search robot without a prior map: generated maps of the unseen space, weighted by what it hears (ROS 2, Jetson Orin Nano). Dean's Award, 2026 CAU Engineering Fair. | [generative-survivor-search](https://github.com/Kwon-Junhyeong/generative-survivor-search), [Case study](https://kwon-junhyeong.github.io/generative-survivor-search/) |
+| Smart indoor walker | Maps a room with LiDAR, drives to a clicked goal, and lifts its seat (ROS 2, Nav2). Top Excellence Award, 2025 SDGs Social Problem-Solving Competition. | [smart-indoor-walker](https://github.com/Kwon-Junhyeong/smart-indoor-walker), [Case study](https://kwon-junhyeong.github.io/smart-indoor-walker/) |
 | Live captioning device | Tabletop device that labels each caption with its speaker (ROS 2, Jetson Orin Nano) | [live-caption-device](https://github.com/Kwon-Junhyeong/live-caption-device) |
 | Face-tracking gimbal | Two-axis camera gimbal with closed-loop FOC firmware on an STM32 | [tracking-gimbal-foc](https://github.com/Kwon-Junhyeong/tracking-gimbal-foc) |
 | LiDAR scan-matching accelerator | Gauss-Newton scan matching on an FPGA (Verilog, ZCU104) | [scan-matching-accelerator](https://github.com/Kwon-Junhyeong/scan-matching-accelerator) |
