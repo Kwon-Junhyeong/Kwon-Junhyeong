@@ -13,7 +13,7 @@ Robotics Software Engineer | robot audition and deep-learning perception, SLAM a
 | Tool | What it does | Links |
 |---|---|---|
 | stl2bem | Transfer functions of microphones on a rigid body from its STL mesh with the boundary element method, solved once per microphone instead of once per direction | [Code](https://github.com/Kwon-Junhyeong/stl2bem), [PyPI](https://pypi.org/project/stl2bem/), [DOI](https://doi.org/10.5281/zenodo.24376763) |
-| diffractroom | Multichannel room impulse responses from 2D floor plans, with the edge diffraction that carries sound through doors and around corners to microphones out of sight of the source | [Code](https://github.com/Kwon-Junhyeong/diffractroom), [PyPI](https://pypi.org/project/diffractroom/), [DOI](https://doi.org/10.5281/zenodo.25023329) |
+| diffractroom | Multichannel room impulse responses from 2D floor plans, with the edge diffraction that carries sound through doors and around corners to microphones out of sight of the source | [Code](https://github.com/Kwon-Junhyeong/diffractroom), [PyPI](https://pypi.org/project/diffractroom/), [FDTD benchmark](https://doi.org/10.5281/zenodo.25121119) |
 
 ## Research code
 
